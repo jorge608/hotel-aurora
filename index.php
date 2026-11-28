@@ -19,7 +19,7 @@ $desde        = $habitaciones ? min(array_column($habitaciones, 'precio_noche'))
     </div>
     <div class="hero-overlay"></div>
     <div class="container hero-content">
-        <p class="eyebrow">Bienvenido a</p>
+        <p class="eyebrow">Bienvenidos a tu hotel Khipu a</p>
         <h1><?= e(HOTEL_NOMBRE) ?></h1>
         <p class="hero-lema"><?= e(HOTEL_LEMA) ?></p>
         <p class="hero-sub">Habitaciones desde <strong><?= money($desde) ?></strong> por noche · Restaurante · Bar · Spa</p>
